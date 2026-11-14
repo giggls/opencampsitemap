@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 30 30"
+   version="1.1"
+   id="svg6"
+   width="30"
+   height="30"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <metadata
+     id="metadata12">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs10" />
+  <g
+     id="g4491"
+     transform="matrix(0.67631637,0,0,0.67631637,-117.85536,160.61048)"
+     style="stroke-width:1.478598">
+    <rect
+       ry="2.9571958"
+       style="fill:none;stroke:#000000;stroke-width:2.957196;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect2"
+       y="-233.04253"
+       x="178.69649"
+       width="35.486351"
+       rx="2.9571958"
+       height="35.486351" />
+    <g
+       id="g1"
+       style="fill:#000000"
+       transform="translate(-0.07011671,-4.7606855e-5)">
+      <path
+         id="path1"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.18625"
+         d="m 188.50268,-217.57492 c -2.37435,0 -2.37435,2.69151 0,2.69151 h 1.79627 l -1.34576,5.3888 h -4.04015 c -2.37435,0 -2.37435,2.6944 0,2.6944 h 3.36727 l -1.57101,6.28693 h 2.69151 l 1.5739,-6.28693 h 9.42895 l 1.57101,6.28693 h 2.6944 l -1.5739,-6.28693 h 3.36728 c 2.40498,0 2.40478,-2.6944 0,-2.6944 h -4.04016 l -1.34575,-5.3888 h 1.79626 c 2.40497,0 2.40479,-2.69151 0,-2.69151 z m 4.49066,2.69151 h 5.3888 l 1.34576,5.3888 h -8.08031 z" />
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.18625"
+         d="m 196.50978,-230.08534 -14.78598,5.92957 v 3.38831 l 14.78598,-5.08247 14.78598,5.08247 v -3.38831 z"
+         id="wilderness-hut" />
+    </g>
+  </g>
+</svg>

@@ -296,6 +296,10 @@ var facilities = {
     "yes": {
       "icon": "picnic_table.svg",
       "text": "table(s) de picnic disponibles",
+    },
+    "covered": {
+      "icon": "picnic_table_covered.svg",
+      "text": "table(s) de picnic couverte disponibles",
     }
   },
   "kitchen": {
