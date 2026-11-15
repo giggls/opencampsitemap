@@ -7,7 +7,7 @@ Just use the instance at https://opencampingmap.org/ instead.
 If you just want to experiment with the frontend code 
 have a look at  README-dev.md.
 
-If you want to install the whole stuff including backen on your own machine
+If you want to install the whole stuff including backend on your own machine
 follow these (likely incomplete) instructions for Debian 13.
 
 * Install osmpoidb from https://github.com/giggls/osmpoidb

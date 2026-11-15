@@ -1,4 +1,4 @@
-FROM docker.io/node:24
+FROM docker.io/node:26
 
 # Create app directory
 WORKDIR /opt/ocm

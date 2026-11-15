@@ -1,10 +1,15 @@
 # Development notes
 
-For development on any Linux machine first build icons by running ``make``,
-ant run the following afterwards:
+For development on any Linux machine first build icons and container by running ``make``,
+ant run the following two servers afterwards:
 
 mitmdump --listen-port 8000 --mode reverse:https://opencampingmap.org
 ./nodejs-campmap.js -u http://127.0.0.1:8000/getcampsites -d http://127.0.0.1:8000/getimportdate -f http://127.0.0.1:8000
+
+To run nodejs-campmap.js inside a container use:
+podman run  --replace --name campmap-srv --network=host -v .:/opt/ocm/map campmap-srv \
+-u http://127.0.0.1:8000/getcampsites -d http://127.0.0.1:8000/getimportdate -f http://127.0.0.1:8000
+
 
 To view the map point your Browser to http://localhost:54445/
 
