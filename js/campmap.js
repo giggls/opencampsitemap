@@ -264,7 +264,8 @@ if (lslang != null) {
 }
 
 var geocoderControl = new L.Control.geocoder({
-  showResultIcons: true
+  showResultIcons: true,
+  expand: 'click'
 });
 geocoderControl.addTo(map);
 
